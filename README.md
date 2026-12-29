@@ -14,6 +14,13 @@ The dashboard helps users understand key business metrics through visualizations
 - Data Analysis & Visualization
 
 ## Dashboard Features
+## Dashboard Preview
+
+### Dashboard Overview
+![Dashboard Overview](dashboard-overview.png)
+
+### Charts and Analysis
+![Dashboard Charts](dashboard-charts.png)
 
 ### Key Performance Indicators (KPIs)
 - Total Sales
